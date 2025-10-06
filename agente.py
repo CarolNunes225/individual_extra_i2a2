@@ -14,6 +14,7 @@ from reportlab.lib import colors
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 import warnings
+
 warnings.filterwarnings('ignore')
 
 # ------------------- Funções do agente melhoradas -------------------
